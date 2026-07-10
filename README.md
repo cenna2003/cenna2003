@@ -17,6 +17,6 @@
 
 📫 Reach me:
 - LinkedIn: www.linkedin.com/in/cenna-joji
-- Email: your-email@example.com
+- Email: cennajoji@example.com
 
 🌍 Kerala, India | IST (UTC+05:30)
